@@ -1,0 +1,9 @@
+version = 1
+SPDX-PackageName = "SACPL"
+SPDX-PackageSupplier = "Smech <smech@smech.xyz>"
+
+[[annotations]]
+path = ["README.md", "PACKAGING.md", "LICENSE.txt"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Smech <smech@smech.xyz>"
+SPDX-License-Identifier = "LicenseRef-SACPL AND MIT"
